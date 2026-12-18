@@ -21,6 +21,7 @@
 
 | Projet | Description |
 | --- | --- |
+| [dns-simulator-java](https://github.com/IlyesOTF/dns-simulator-java) | Simulateur de résolution DNS en ligne de commande (Java 17, Maven, JUnit 5, Checkstyle) : recherche directe et inverse, listing par domaine, patron Commande |
 | [PyDU](https://github.com/IlyesOTF/PyDU) | Analyse de l'occupation disque : un script Python parcourt une arborescence et génère une treemap interactive en HTML (D3.js) |
 | [PPEI-L3-2025](https://github.com/IlyesOTF/PPEI-L3-2025) | Dépôt du cours de projet de L3 (Université d'Évry Paris-Saclay) auquel j'ai contribué |
 
