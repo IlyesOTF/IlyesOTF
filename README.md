@@ -31,4 +31,4 @@
 - **M1 IRS** : Université Paris-Saclay (en cours)
 - **L3 ASR** (Administration Systèmes et Réseaux) : Université d'Évry Paris-Saclay
 - **L2 Informatique** : Université d'Évry Paris-Saclay
-- **L1 Mathématiques-Informatique** : Université d'Évry Paris-Saclay
+- **L1 Maths-Info** : Université d'Évry Paris-Saclay
